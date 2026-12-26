@@ -1,0 +1,184 @@
+{
+  "version": "0.1.2",
+  "vcs": "local git repo in build_sprint (tag v0.1.2)",
+  "wheel_file": "astrontrs-0.1.2-py3-none-any.whl",
+  "wheel_sha256": "9e6af92e1388c2122619a73f513ace271adcfaa1307c967fdc9b6556b1e49fc8",
+  "file_count": 35,
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "size_bytes": 5166,
+      "sha256": "03d3b8280d5e4c0c461e657e7e75107c8284900d98eb47f0b50c8307b4bebdfc"
+    },
+    {
+      "path": "Custom Tools/benchmark_offline.py",
+      "size_bytes": 2882,
+      "sha256": "7ab46c6a83699d5c7706aaabae2086ea2d0201bf45a2f5c591d5e27cbd274e1e"
+    },
+    {
+      "path": "Custom Tools/check_hipep_reference.py",
+      "size_bytes": 5218,
+      "sha256": "2bacd221afa293a04af903d567462599ae31a02cca423f90b5fa95df8544eb32"
+    },
+    {
+      "path": "KNOWN_LIMITATIONS.md",
+      "size_bytes": 2005,
+      "sha256": "f1ba9d5edae8a6582101d7523c502a4b832da776a55e25e214cb1a158d1f05bf"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 3517,
+      "sha256": "7ccdb4d967160ec93afe7db523ab45290ab3e8747fc143e19b6a73e190451893"
+    },
+    {
+      "path": "config.example.toml",
+      "size_bytes": 794,
+      "sha256": "a7fe29d3084642b0d8d866c5a63c592a63f0ec9d860f748dcc3bdf1ab7807bac"
+    },
+    {
+      "path": "docs/architecture.md",
+      "size_bytes": 5519,
+      "sha256": "75a20fc025aeb8eb944189cbcf2993624d6a5082bb41531eea406e856b660043"
+    },
+    {
+      "path": "docs/source_manifest.json",
+      "size_bytes": 2574,
+      "sha256": "7a153eb8e859e838bcad32418387d15c18a8c42bc80009ddc6bd8f0f6b4c8a80"
+    },
+    {
+      "path": "docs/verification.md",
+      "size_bytes": 10901,
+      "sha256": "f05cdbd17ac951855791607511ec2b84b486c4672ca24a777b2f9e3616bff33b"
+    },
+    {
+      "path": "docs/version_manifest_v0.1.0.json",
+      "size_bytes": 4733,
+      "sha256": "56a85c3c6c86545f6f27a7e31018792f16dbd55fb20cbc90236302281ad70e95"
+    },
+    {
+      "path": "docs/version_manifest_v0.1.1.json",
+      "size_bytes": 5069,
+      "sha256": "80666acb45f749e6851e04c15bf00547111dbdeb3feda05243e1b0f484d70f47"
+    },
+    {
+      "path": "pyproject.toml",
+      "size_bytes": 919,
+      "sha256": "3a0b21e5e920be8420d1d8bbb68c52b3bce873b28cad5604f119ed66936c21cc"
+    },
+    {
+      "path": "requirements.lock",
+      "size_bytes": 350,
+      "sha256": "029b9ed4f9a3e7304a229c9bdbe7e8ecf1dbf15a49c68c85aa9131e0fbbc578a"
+    },
+    {
+      "path": "src/astrontrs/__init__.py",
+      "size_bytes": 141,
+      "sha256": "ee490156533d7cb3b2580d665ec4afb9c68b8737fe369b0d7bc1e0a2a57553d6"
+    },
+    {
+      "path": "src/astrontrs/cli.py",
+      "size_bytes": 7933,
+      "sha256": "7ffeb02929d20f5cbcef042945de313a7277248a15010eeadfeebd233d301c37"
+    },
+    {
+      "path": "src/astrontrs/conditions.py",
+      "size_bytes": 11125,
+      "sha256": "dfe303518bc90c3facb1295b61fc05479c9a6e1b9d4a940e451f030509b27a30"
+    },
+    {
+      "path": "src/astrontrs/config.py",
+      "size_bytes": 5293,
+      "sha256": "759def54d27d621f0ab4080b652783d7f1bf56a2ee521433c397126118af4dbe"
+    },
+    {
+      "path": "src/astrontrs/db.py",
+      "size_bytes": 8090,
+      "sha256": "33c8fefc5c63f05e513960b71a8eea12c7a77d1fec9c07863136d4f022f8c02a"
+    },
+    {
+      "path": "src/astrontrs/evidence.py",
+      "size_bytes": 8189,
+      "sha256": "9b6ac177fc71f8d921219d02b7cb436ce932f1ef4d1f22d288c17f27aee6fa8f"
+    },
+    {
+      "path": "src/astrontrs/export.py",
+      "size_bytes": 5983,
+      "sha256": "355590a40533227056f27227db473a5f0a1dc5c216738fb27f80de0bbf4f1af1"
+    },
+    {
+      "path": "src/astrontrs/extract.py",
+      "size_bytes": 70510,
+      "sha256": "f43948aa3081165f3e71770aaa80bc45e286fe0059276c2f34476e712b78b86a"
+    },
+    {
+      "path": "src/astrontrs/index.py",
+      "size_bytes": 7177,
+      "sha256": "4f62683e795dd1d2e583c7f061e7f8651e3df360c5dfcee620d000826803f9a4"
+    },
+    {
+      "path": "src/astrontrs/ingest.py",
+      "size_bytes": 17200,
+      "sha256": "9f1aa9a437884e9b98cd30598e9889c257f1c365ac4d850ebf21bc0c93b3f33e"
+    },
+    {
+      "path": "src/astrontrs/query.py",
+      "size_bytes": 46839,
+      "sha256": "d32e8bc45fdfeb8459c933625fd2fd5ec3c9bf37a367fb02a0f33e849b371bad"
+    },
+    {
+      "path": "src/astrontrs/units.py",
+      "size_bytes": 13847,
+      "sha256": "202b9ed8636fad45bb014cf6bf4091cedbafd5755288ec2b7272e722792a002f"
+    },
+    {
+      "path": "src/astrontrs/verify.py",
+      "size_bytes": 6563,
+      "sha256": "4f565768b432b3743dc63fb582d90f7f10df5c2c9498d64ed9553848efdc8719"
+    },
+    {
+      "path": "tests/conftest.py",
+      "size_bytes": 887,
+      "sha256": "ae40716a37dff67811539e9df63584617a2a1847fe8339a5e2c9b0da6f936d3f"
+    },
+    {
+      "path": "tests/fixtures/gate_r2_generator.py",
+      "size_bytes": 5155,
+      "sha256": "b5c0fad99be70457cec5fff3ac8a11c3fc439b12a407447ef0471a0df1b21489"
+    },
+    {
+      "path": "tests/fixtures/hipep_20040139476.pdf",
+      "size_bytes": 602567,
+      "sha256": "c3d6db2fa9049b43ee0464058d813aa4c6990450239c94dfbd987754e5f684c1"
+    },
+    {
+      "path": "tests/fixtures/hipep_table1_reference.json",
+      "size_bytes": 2559,
+      "sha256": "8bafefd3384236a302c9793ab22f40f067cd7215ed0d83fc4a9a720826a2ed2f"
+    },
+    {
+      "path": "tests/fixtures/synthetic_generator.py",
+      "size_bytes": 4047,
+      "sha256": "1ba9c68e38293301533aadfd0e29b3a36aa276dd9e0751da20592de24e4f71b6"
+    },
+    {
+      "path": "tests/test_acceptance_at01_to_at09.py",
+      "size_bytes": 18718,
+      "sha256": "62dbbde453631c6c441dac4dbc02cfef7202424e635e89c621508efd4745dbd9"
+    },
+    {
+      "path": "tests/test_gate_r1.py",
+      "size_bytes": 16922,
+      "sha256": "78c6b93233a8f741f1cb383d22e3362b56c5cce82db4b55054399fb380643864"
+    },
+    {
+      "path": "tests/test_gate_r2.py",
+      "size_bytes": 13197,
+      "sha256": "69dda51407534044e056d8c00bf25199a0622f5d60a54f79fa3131b9c5a499ca"
+    },
+    {
+      "path": "tests/test_units_and_contract.py",
+      "size_bytes": 2416,
+      "sha256": "4a67d77bacf4d8a17b5a3298cacf2f8f1425123a41852e5632eb9309d7240c03"
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "version": "0.1.1",
+  "vcs": "none (git intentionally omitted in synced Drive directory)",
+  "file_count": 30,
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "size_bytes": 3357,
+      "sha256": "31146d35877db6fa8f6fa010829c2f4908d54d779c9668ca09f1f36977e1f969"
+    },
+    {
+      "path": "Custom Tools/benchmark_offline.py",
+      "size_bytes": 2882,
+      "sha256": "7ab46c6a83699d5c7706aaabae2086ea2d0201bf45a2f5c591d5e27cbd274e1e"
+    },
+    {
+      "path": "Custom Tools/check_hipep_reference.py",
+      "size_bytes": 5218,
+      "sha256": "2bacd221afa293a04af903d567462599ae31a02cca423f90b5fa95df8544eb32"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 3517,
+      "sha256": "7ccdb4d967160ec93afe7db523ab45290ab3e8747fc143e19b6a73e190451893"
+    },
+    {
+      "path": "config.example.toml",
+      "size_bytes": 794,
+      "sha256": "a7fe29d3084642b0d8d866c5a63c592a63f0ec9d860f748dcc3bdf1ab7807bac"
+    },
+    {
+      "path": "docs/architecture.md",
+      "size_bytes": 5519,
+      "sha256": "75a20fc025aeb8eb944189cbcf2993624d6a5082bb41531eea406e856b660043"
+    },
+    {
+      "path": "docs/source_manifest.json",
+      "size_bytes": 2574,
+      "sha256": "7a153eb8e859e838bcad32418387d15c18a8c42bc80009ddc6bd8f0f6b4c8a80"
+    },
+    {
+      "path": "docs/verification.md",
+      "size_bytes": 10444,
+      "sha256": "80d04810312c92fa946fa77d7db3fe1b0675b55d7bd5d9d19677c792087e5033"
+    },
+    {
+      "path": "docs/version_manifest_v0.1.0.json",
+      "size_bytes": 4733,
+      "sha256": "56a85c3c6c86545f6f27a7e31018792f16dbd55fb20cbc90236302281ad70e95"
+    },
+    {
+      "path": "pyproject.toml",
+      "size_bytes": 919,
+      "sha256": "0fe6eb3c57ffb59cc7c9adf2ec2b3d340daee0e04cccb68722f4e8a669874dd7"
+    },
+    {
+      "path": "requirements.lock",
+      "size_bytes": 350,
+      "sha256": "029b9ed4f9a3e7304a229c9bdbe7e8ecf1dbf15a49c68c85aa9131e0fbbc578a"
+    },
+    {
+      "path": "src/astrontrs/__init__.py",
+      "size_bytes": 141,
+      "sha256": "8b12d0ff2d62a57f8c76bf130876566722533eb0e91e59d2d52de6c964393bda"
+    },
+    {
+      "path": "src/astrontrs/cli.py",
+      "size_bytes": 7764,
+      "sha256": "8ea9daecdcd72d848b93ea131026c7decaabafac9bb9950330a2e0841de2fd25"
+    },
+    {
+      "path": "src/astrontrs/config.py",
+      "size_bytes": 5293,
+      "sha256": "759def54d27d621f0ab4080b652783d7f1bf56a2ee521433c397126118af4dbe"
+    },
+    {
+      "path": "src/astrontrs/db.py",
+      "size_bytes": 6862,
+      "sha256": "43a8ffae8b34bfed2da7f20aae4bf570f44a9d2192e301feed39e0c97a0c362e"
+    },
+    {
+      "path": "src/astrontrs/evidence.py",
+      "size_bytes": 7199,
+      "sha256": "48d5cbfa30442fb91d943693d23ed612af4a29ac74c8866411e9beed3207f884"
+    },
+    {
+      "path": "src/astrontrs/export.py",
+      "size_bytes": 5132,
+      "sha256": "6be79abbbda97d00bc6b734c0ace0c078ea64cd29e1f888780fe3e40938afa2e"
+    },
+    {
+      "path": "src/astrontrs/extract.py",
+      "size_bytes": 28568,
+      "sha256": "63b39d0b3f443cca50fd57a2e38fadda16bff79e1d188be5e8575daafc4afcaf"
+    },
+    {
+      "path": "src/astrontrs/index.py",
+      "size_bytes": 7182,
+      "sha256": "4c06f4f21c902e6c4af8359a4a9dca71da6ec58d23ba0958686da49175ca8917"
+    },
+    {
+      "path": "src/astrontrs/ingest.py",
+      "size_bytes": 16216,
+      "sha256": "85ab08409f40b9181f7ee58f0159acb9f6f890a23a5938474303afbbfbb71ace"
+    },
+    {
+      "path": "src/astrontrs/query.py",
+      "size_bytes": 37235,
+      "sha256": "42eccc3b71d968695b34d596c4be2b24b28defd15074a82da9ba5533b440aa64"
+    },
+    {
+      "path": "src/astrontrs/units.py",
+      "size_bytes": 13847,
+      "sha256": "202b9ed8636fad45bb014cf6bf4091cedbafd5755288ec2b7272e722792a002f"
+    },
+    {
+      "path": "src/astrontrs/verify.py",
+      "size_bytes": 5661,
+      "sha256": "776b3d370421960983b1ae1191da33a34c9d6711493c99c8fe0edf7af8b62303"
+    },
+    {
+      "path": "tests/conftest.py",
+      "size_bytes": 887,
+      "sha256": "ae40716a37dff67811539e9df63584617a2a1847fe8339a5e2c9b0da6f936d3f"
+    },
+    {
+      "path": "tests/fixtures/hipep_20040139476.pdf",
+      "size_bytes": 602567,
+      "sha256": "c3d6db2fa9049b43ee0464058d813aa4c6990450239c94dfbd987754e5f684c1"
+    },
+    {
+      "path": "tests/fixtures/hipep_table1_reference.json",
+      "size_bytes": 2559,
+      "sha256": "8bafefd3384236a302c9793ab22f40f067cd7215ed0d83fc4a9a720826a2ed2f"
+    },
+    {
+      "path": "tests/fixtures/synthetic_generator.py",
+      "size_bytes": 4047,
+      "sha256": "1ba9c68e38293301533aadfd0e29b3a36aa276dd9e0751da20592de24e4f71b6"
+    },
+    {
+      "path": "tests/test_acceptance_at01_to_at09.py",
+      "size_bytes": 18718,
+      "sha256": "62dbbde453631c6c441dac4dbc02cfef7202424e635e89c621508efd4745dbd9"
+    },
+    {
+      "path": "tests/test_gate_r1.py",
+      "size_bytes": 16922,
+      "sha256": "78c6b93233a8f741f1cb383d22e3362b56c5cce82db4b55054399fb380643864"
+    },
+    {
+      "path": "tests/test_units_and_contract.py",
+      "size_bytes": 2416,
+      "sha256": "4a67d77bacf4d8a17b5a3298cacf2f8f1425123a41852e5632eb9309d7240c03"
+    }
+  ]
+}

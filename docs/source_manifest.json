@@ -1,0 +1,53 @@
+{
+  "manifest_version": "1.0",
+  "generated_at_utc": "2026-12-15T02:45:00Z",
+  "public_sources": [
+    {
+      "source_id": "ntrs-20040139476",
+      "title": "The High Power Electric Propulsion (HiPEP) Ion Thruster",
+      "report_numbers": [
+        "NASA/TM-2004-213194",
+        "E-14693",
+        "AIAA Paper 2004-3812"
+      ],
+      "authors": [
+        "Foster, John E.",
+        "Haag, Tom",
+        "Patterson, Michael",
+        "Williams, George J., Jr.",
+        "Sovey, James S.",
+        "Carpenter, Christian",
+        "Kamhawi, Hani",
+        "Malone, Shane",
+        "Elliot, Fred"
+      ],
+      "organization": "NASA Glenn Research Center",
+      "publication_date": "2004-09-01",
+      "citation_url": "https://ntrs.nasa.gov/citations/20040139476",
+      "download_url": "https://ntrs.nasa.gov/api/citations/20040139476/downloads/20040139476.pdf",
+      "local_fixture_path": "tests/fixtures/hipep_20040139476.pdf",
+      "sha256": "c3d6db2fa9049b43ee0464058d813aa4c6990450239c94dfbd987754e5f684c1",
+      "size_bytes": 602567,
+      "retrieved_at_utc": "2026-12-15T02:43:30Z",
+      "rights": {
+        "distribution": "PUBLIC",
+        "determination_type": "GOV_PUBLIC_USE_PERMITTED",
+        "is_export_control": "NO",
+        "ear": "NO",
+        "export-control": "NO"
+      }
+    }
+  ],
+  "software_dependencies": [
+    { "name": "pdfplumber", "version": "0.11.11", "license": "MIT", "source": "https://pypi.org/project/pdfplumber/" },
+    { "name": "pdfminer.six", "version": "20260107", "license": "MIT", "source": "https://pypi.org/project/pdfminer.six/" },
+    { "name": "pypdf", "version": "7.4.0", "license": "BSD-3-Clause", "source": "https://pypi.org/project/pypdf/" },
+    { "name": "Pint", "version": "0.26.2", "license": "BSD-3-Clause", "source": "https://pypi.org/project/Pint/" },
+    { "name": "platformdirs", "version": "4.15.1", "license": "MIT", "source": "https://pypi.org/project/platformdirs/" },
+    { "name": "Pillow", "version": "13.0.0", "license": "MIT-CMU", "source": "https://pypi.org/project/pillow/" },
+    { "name": "cryptography", "version": "51.0.1", "license": "Apache-2.0 OR BSD-3-Clause", "source": "https://pypi.org/project/cryptography/" },
+    { "name": "pytest", "version": "9.2.0", "license": "MIT", "source": "https://pypi.org/project/pytest/" },
+    { "name": "reportlab", "version": "5.1.3", "license": "BSD-3-Clause", "source": "https://pypi.org/project/reportlab/" },
+    { "name": "pypdfium2", "version": "5.15.2", "license": "BSD-3-Clause / Apache-2.0", "source": "https://pypi.org/project/pypdfium2/" }
+  ]
+}

@@ -1,0 +1,21 @@
+# AstroNTRS Configuration Template
+# Runtime data, SQLite databases, and caches MUST remain outside the synced Google Drive tree.
+
+[storage]
+# Leave unset to use the platform application-data directory:
+# macOS default: ~/Library/Application Support/AstroNTRS/data
+# Override via ASTRONTRS_DATA_DIR environment variable or --data-dir CLI flag.
+# data_dir = "/path/to/astrontrs/data"
+
+[extraction]
+max_file_bytes = 104857600 # 100 MiB safety cap per document
+max_pages = 500
+max_table_cells = 10000
+page_index_convention = "1-based PDF page index; printed page labels stored separately"
+
+[units]
+standard_gravity_m_s2 = 9.80665
+rounding_policy = "half_even_4_sig_figs_for_consistency_checks; exact_decimal_for_unit_scaling"
+
+[runtime]
+offline_only = true
