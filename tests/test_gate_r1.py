@@ -1,4 +1,4 @@
-"""GATEA-R1 acceptance and limit tests: AT-02a, AT-04b, AT-06b, AT-10, and R4 limits."""
+"""v0.1.1 acceptance and limit tests: AT-02a, AT-04b, AT-06b, AT-10, and R4 limits."""
 
 from __future__ import annotations
 
@@ -185,60 +185,61 @@ def test_at06b_offline_monitor_mutation_negative_controls_and_os_sandbox(tmp_pat
     net_log.unlink()
 
     # 4. OS-level macOS sandbox-exec (deny network*) negative control + full CLI suite
-    sb_profile = "(version 1)(allow default)(deny network*)"
-    curl_ctrl = subprocess.run(
-        ["/usr/bin/sandbox-exec", "-p", sb_profile, "curl", "-sS", "--max-time", "2", "http://1.1.1.1/"],
-        capture_output=True,
-        text=True,
-    )
-    assert curl_ctrl.returncode != 0
-
-    raw_sock_ctrl = subprocess.run(
-        [
-            "/usr/bin/sandbox-exec",
-            "-p",
-            sb_profile,
-            sys.executable,
-            "-c",
-            "import socket; socket.create_connection(('1.1.1.1', 80), timeout=1)",
-        ],
-        capture_output=True,
-        text=True,
-    )
-    assert raw_sock_ctrl.returncode != 0
-
-    data_dir = tmp_path / "os_sandbox_data"
-    cli_cmds = [
-        ["ingest", str(HIPEP_PDF)],
-        ["search", "DC HiPEP thruster performance"],
-        ["--json", "ask", "What thrust is reported at 24.4 kW for DC HiPEP?"],
-    ]
-    result_id = None
-    for args in cli_cmds:
-        proc = subprocess.run(
-            ["/usr/bin/sandbox-exec", "-p", sb_profile, sys.executable, "-m", "astrontrs.cli", "--data-dir", str(data_dir), *args],
-            env=env,
+    if sys.platform == "darwin" and Path("/usr/bin/sandbox-exec").exists():
+        sb_profile = "(version 1)(allow default)(deny network*)"
+        curl_ctrl = subprocess.run(
+            ["/usr/bin/sandbox-exec", "-p", sb_profile, "curl", "-sS", "--max-time", "2", "http://1.1.1.1/"],
             capture_output=True,
             text=True,
-            check=True,
         )
-        if "ask" in args:
-            result_id = json.loads(proc.stdout)["result_id"]
+        assert curl_ctrl.returncode != 0
 
-    assert result_id is not None
-    for tail_args in (
-        ["inspect", result_id],
-        ["export", result_id, "--format", "json"],
-        ["verify"],
-    ):
-        subprocess.run(
-            ["/usr/bin/sandbox-exec", "-p", sb_profile, sys.executable, "-m", "astrontrs.cli", "--data-dir", str(data_dir), *tail_args],
-            env=env,
+        raw_sock_ctrl = subprocess.run(
+            [
+                "/usr/bin/sandbox-exec",
+                "-p",
+                sb_profile,
+                sys.executable,
+                "-c",
+                "import socket; socket.create_connection(('1.1.1.1', 80), timeout=1)",
+            ],
             capture_output=True,
             text=True,
-            check=True,
         )
-    assert not net_log.exists()
+        assert raw_sock_ctrl.returncode != 0
+
+        data_dir = tmp_path / "os_sandbox_data"
+        cli_cmds = [
+            ["ingest", str(HIPEP_PDF)],
+            ["search", "DC HiPEP thruster performance"],
+            ["--json", "ask", "What thrust is reported at 24.4 kW for DC HiPEP?"],
+        ]
+        result_id = None
+        for args in cli_cmds:
+            proc = subprocess.run(
+                ["/usr/bin/sandbox-exec", "-p", sb_profile, sys.executable, "-m", "astrontrs.cli", "--data-dir", str(data_dir), *args],
+                env=env,
+                capture_output=True,
+                text=True,
+                check=True,
+            )
+            if "ask" in args:
+                result_id = json.loads(proc.stdout)["result_id"]
+
+        assert result_id is not None
+        for tail_args in (
+            ["inspect", result_id],
+            ["export", result_id, "--format", "json"],
+            ["verify"],
+        ):
+            subprocess.run(
+                ["/usr/bin/sandbox-exec", "-p", sb_profile, sys.executable, "-m", "astrontrs.cli", "--data-dir", str(data_dir), *tail_args],
+                env=env,
+                capture_output=True,
+                text=True,
+                check=True,
+            )
+        assert not net_log.exists()
 
 
 def test_at10_named_conditions_hipep_only_and_matrix(isolated_env, tmp_path: Path) -> None:
