@@ -7,7 +7,7 @@
 
 ## Root Cause Analysis: Wrong-Mode Defect in v0.1.1
 
-Although GATEA-R1 introduced named-condition matching, wrong-mode rows still slipped through on unseen multi-mode reports for four compounding structural reasons:
+Although v0.1.1 introduced named-condition matching, wrong-mode rows still slipped through on unseen multi-mode reports for four compounding structural reasons:
 
 1. **Untyped token-bag extraction (`extract.py`):** `_build_table_from_grid` stored `row_conditions` only as raw header-to-cell strings without typed slot identities (`operating_mode`, `propellant`, `thruster`, etc.) or provenance scopes (`row`, `table`, `section`, `document`).
 2. **Permissive token-union eligibility (`query.py`):** `_check_named_conditions_for_row` combined row tokens, caption, section heading, column headers, and (filtered) document title into a single `eligible_union` bag. Any query token matching a header or caption word passed, even when the row's own `Mode` cell held a different mode (for example, `CW` or `DC` passing a `pulsed` query when `"pulsed"` appeared in the document title or table caption).
@@ -49,7 +49,7 @@ VENV12="$HOME/Library/Application Support/AstroNTRS/venv_v012"
 PYTHONDONTWRITEBYTECODE=1 "$VENV12/bin/python" -m pytest -v tests
 PYTHONDONTWRITEBYTECODE=1 sandbox-exec -p '(version 1)(allow default)(deny network*)' "$VENV12/bin/python" -m pytest -v tests
 PYTHONDONTWRITEBYTECODE=1 sandbox-exec -p '(version 1)(allow default)(deny network*)' "$VENV12/bin/astrontrs" verify
-PYTHONDONTWRITEBYTECODE=1 "$VENV12/bin/python" "Custom Tools/check_hipep_reference.py" --json
+PYTHONDONTWRITEBYTECODE=1 "$VENV12/bin/python" "tools/check_hipep_reference.py" --json
 ```
 
 ## Open Defects & Known Limitations
@@ -59,4 +59,4 @@ See `KNOWN_LIMITATIONS.md` for full details:
 2. No OCR for scanned/image-only pages (`no_extractable_text` flagged on HiPEP PDF pages 17, 19, 20).
 3. `ask` is table-centric; free-prose claims use `search` + `inspect`.
 4. Unruled column clustering requires `>= 8.5` pt column gutters and non-numeric headers (unless continuing a cross-page table), failing loudly with `table_extraction_incomplete` when ambiguous.
-5. `v0.1.2` verification results are reproducible offline via `pytest` and `Custom Tools/check_hipep_reference.py`.
+5. `v0.1.2` verification results are reproducible offline via `pytest` and `tools/check_hipep_reference.py`.

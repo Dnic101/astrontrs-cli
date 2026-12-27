@@ -9,12 +9,12 @@
       "sha256": "31146d35877db6fa8f6fa010829c2f4908d54d779c9668ca09f1f36977e1f969"
     },
     {
-      "path": "Custom Tools/benchmark_offline.py",
+      "path": "tools/benchmark_offline.py",
       "size_bytes": 2882,
       "sha256": "7ab46c6a83699d5c7706aaabae2086ea2d0201bf45a2f5c591d5e27cbd274e1e"
     },
     {
-      "path": "Custom Tools/check_hipep_reference.py",
+      "path": "tools/check_hipep_reference.py",
       "size_bytes": 5218,
       "sha256": "2bacd221afa293a04af903d567462599ae31a02cca423f90b5fa95df8544eb32"
     },

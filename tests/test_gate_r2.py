@@ -1,4 +1,4 @@
-"""GATEA-R2 regression tests: AT-11 (unseen table layouts & loud diagnostics) and AT-12 (typed conditions)."""
+"""v0.1.2 regression tests: AT-11 (unseen table layouts & loud diagnostics) and AT-12 (typed conditions)."""
 
 from __future__ import annotations
 

@@ -8,7 +8,7 @@
 - **R3 (Generic regression suite):** Added `tests/test_gate_r2.py` (`AT-11`, `AT-12`) and `tests/fixtures/gate_r2_generator.py` while keeping all `v0.1.1` test files byte-identical.
 - **R5 (Hygiene & documentation):** Added `KNOWN_LIMITATIONS.md`, updated `docs/verification.md` with `AT-11`/`AT-12`, documented the wrong-mode root cause and OS vs. in-process offline enforcement, bumped version to `0.1.2`, and built a non-editable wheel into `venv_v012`.
 
-## [0.1.1] - 2026-12-15 (GATEA-R1)
+## [0.1.1] - 2026-12-15
 
 ### Fixed
 - **R1 (Named condition enforcement):** Replaced prose-bag scoring with mandatory eligibility filtering against document title, table caption, section heading, table headers, and row operating conditions before ranking; unmatched named conditions return `missing_evidence` naming the unsupported condition(s). Added comma-formatted numeric parsing (`24,400 W`), tightened numeric tolerance (`rel_tol=1e-6`), and carried `named_conditions`/`unmatched_conditions` and `table_metadata` through storage and export (`AT-02a`, `AT-10`).
@@ -17,7 +17,7 @@
 - **R4 (Limits coverage):** Added explicit tests for `max_file_bytes`, `max_pages` truncation, active-content flags, and blank-cell abstention.
 - **R5 (Hygiene):** Installed `astrontrs` into the isolated venv from a non-editable wheel snapshot, corrected `source_manifest.json` HiPEP byte count (`602567`), corrected SQLite version (`3.50.4`), preserved `v0.1.0` snapshot (`docs/version_manifest_v0.1.0.json`), and recorded open limitations truthfully in `docs/verification.md`.
 
-## [0.1.0] - 2026-12-14 (Stage A)
+## [0.1.0] - 2026-12-14
 
 ### Added
 - Ground-up Python package `astrontrs` under `src/astrontrs/` with isolated local storage outside synced Drive trees.
@@ -26,7 +26,7 @@
 - `pint`-backed dimensional unit engine (`units.py`) with exact decimal scaling, explicit dimensional mismatch rejection, and context-based unit inference with recorded basis.
 - Deterministic SQLite FTS5 lexical index (`index.py`) with custom technical tokenization (`._-/`) and rebuild support (`rebuild-index`).
 - General table-lookup QA (`query.py`) with SI condition matching, missing-point abstention (no interpolation), cross-revision conflict reporting, multi-document/multi-condition ambiguity reporting, and optional `F = 2*eta*P/(g0*Isp)` internal consistency checks.
-- Reproducible JSON/Markdown export (`export.py`), lineage inspection (`evidence.py`), CLI (`cli.py`), self-check (`verify.py`), and `Custom Tools/` verification wrappers.
+- Reproducible JSON/Markdown export (`export.py`), lineage inspection (`evidence.py`), CLI (`cli.py`), self-check (`verify.py`), and `tools/` verification wrappers.
 - Acceptance test suite covering AT-01 through AT-09 against synthetic fixtures and public NASA NTRS 20040139476.
 
 ### Open Limitations

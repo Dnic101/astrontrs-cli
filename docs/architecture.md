@@ -1,4 +1,4 @@
-# AstroNTRS Architecture (Stage A)
+# AstroNTRS Architecture
 
 ## Overview
 
@@ -6,7 +6,7 @@ AstroNTRS is an offline-first, deterministic research assistant for aerospace pr
 
 ## Directory & Storage Separation
 
-- **Synced Master Repository (`AstroNTRS Master Repo/`)**: Source code (`src/astrontrs/`), CLI wrappers (`Custom Tools/`), tests & fixtures (`tests/`), configuration template (`config.example.toml`), lockfile (`requirements.lock`), and documentation (`docs/`).
+- **Synced Master Repository (`astrontrs-cli/`)**: Source code (`src/astrontrs/`), CLI wrappers (`tools/`), tests & fixtures (`tests/`), configuration template (`config.example.toml`), lockfile (`requirements.lock`), and documentation (`docs/`).
 - **Local Runtime Data Directory (outside synced Drive tree)**: Defaults to `platformdirs.user_data_dir("AstroNTRS")` (`~/Library/Application Support/AstroNTRS/data` on macOS) or `ASTRONTRS_DATA_DIR` / `--data-dir`. Holds:
   - `astrontrs.sqlite3`: Relational evidence graph + FTS5 lexical index.
   - `blobs/<sha256>.bin`: Immutable copies of ingested raw document bytes for deterministic index rebuilds.

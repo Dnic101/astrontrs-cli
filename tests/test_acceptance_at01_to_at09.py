@@ -1,4 +1,4 @@
-"""Acceptance tests AT-01 through AT-09 for AstroNTRS Stage A."""
+"""Acceptance tests AT-01 through AT-09 for AstroNTRS v0.1."""
 
 from __future__ import annotations
 

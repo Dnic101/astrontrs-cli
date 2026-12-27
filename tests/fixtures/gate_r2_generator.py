@@ -1,4 +1,4 @@
-"""Synthetic PDF fixture builders for GATEA-R2 (AT-11 unseen layouts & AT-12 typed conditions)."""
+"""Synthetic PDF fixture builders for v0.1.2 (AT-11 unseen layouts & AT-12 typed conditions)."""
 
 from __future__ import annotations
 
