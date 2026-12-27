@@ -8,7 +8,7 @@ version = "0.1.2"
 description = "Offline-first scientific literature ingestion, table extraction, dimensional unit verification, and traceable evidence lookup for aerospace propulsion research."
 readme = "README.md"
 requires-python = ">=3.11"
-license = { text = "MIT" }
+license = "MIT"
 authors = [
   { name = "Dominic D'Aquin" },
 ]
